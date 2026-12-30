@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Shell, { Section } from './Shell'
 
-const description = "A private tool that lets Aroan's AI assistant search and read his own email."
+const description = "A private tool that lets Aroan's AI assistant search, read and draft his own email."
 
 export const metadata = {
   title: 'cortex-mail',
@@ -15,13 +15,14 @@ export default function CortexMail() {
   return (
     <Shell
       title="cortex-mail"
-      lead="A private tool that lets my AI assistant search and read my own email, so I can ask for a receipt or a date instead of digging for it."
+      lead="A private tool that lets my AI assistant search and read my own email, and write drafts I review and send myself."
     >
       <Section title="What it does">
         <ul>
           <li>Searches my Gmail accounts when I ask it to, or when one of my own reminders needs to check for an email.</li>
           <li>Opens a message and shows its text to the assistant working for me.</li>
-          <li>Has read-only access to Gmail. It cannot send, change or delete anything there.</li>
+          <li>Saves a draft in my mailbox when I ask for one. I review it and send it myself.</li>
+          <li>Cannot send, change or delete email in Gmail.</li>
         </ul>
       </Section>
       <Section title="Who can use it">

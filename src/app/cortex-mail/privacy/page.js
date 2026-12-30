@@ -15,12 +15,13 @@ export default function CortexMailPrivacy() {
   return (
     <Shell
       title="cortex-mail privacy policy"
-      lead="cortex-mail is a private tool I use to search and read my own email. Last updated 30 December 2026."
+      lead="cortex-mail is a private tool I use to search, read and draft my own email. Last updated 30 December 2026."
     >
       <Section title="What it accesses">
         <p>
-          With read-only permission, it can read the messages, labels and attachment names in the Gmail accounts I sign in
-          to it, plus the account&apos;s email address to confirm the right one was picked.
+          It can read the messages, labels and attachment names in the Gmail accounts I sign in
+          to it, plus the account&apos;s email address to confirm the right one was picked. It can also create drafts. It has no
+          permission to send, change or delete email.
         </p>
       </Section>
       <Section title="How it is used">
